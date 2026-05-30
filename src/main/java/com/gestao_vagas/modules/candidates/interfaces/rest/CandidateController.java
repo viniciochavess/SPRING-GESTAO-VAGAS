@@ -1,4 +1,4 @@
-package com.gestao_vagas.modules.candidates.controllers;
+package com.gestao_vagas.modules.candidates.interfaces.rest;
 
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
